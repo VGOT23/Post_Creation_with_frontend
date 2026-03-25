@@ -1,0 +1,77 @@
+*{
+  margin : 0%;
+  padding : 0%;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root{
+  height: 100%;
+  width: 100%;
+}
+
+.create-post-section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  height: 100%;
+  width: 100%;
+  background-color: #f0f2f5;
+}
+
+.create-post-section form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  padding: 20px;
+  gap: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.create-post-section input,
+.create-post-section textarea{
+  width: 25vh;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+} 
+
+.create-post-section form button{
+  background-color: lightgreen;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 2vh;
+}
+
+.feed-section{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  padding: 1vh 2vh;
+}
+.feed-section h1{
+    font-size: 5vh;
+    font-weight: 300;
+    padding-left: 20%;
+}
+.feed-section img{
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 10px; 
+}
+.feed-section p{
+  font-size: 2vh;
+  text-align: center;
+}
+.feed-section .post-card{
+  box-shadow: 0px 2px 4px rgba(21, 21, 21, 0.1);
+}
